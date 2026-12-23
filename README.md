@@ -1,4 +1,36 @@
+<div align="center">
+
+<img width="100%" alt="MRI Insight" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0891B2&height=170&section=header&text=MRI%20Insight&fontSize=32&fontColor=FFFFFF&fontAlignY=40"/>
+
 # MRI Insight
+
+**Deep learning for brain MRI analysis**
+
+![Python](https://img.shields.io/badge/Python-0E7490?style=flat-square) ![TensorFlow](https://img.shields.io/badge/TensorFlow-0E7490?style=flat-square) ![Flask](https://img.shields.io/badge/Flask-0E7490?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-0E7490?style=flat-square)
+
+[Developer profile](https://github.com/garvmakhija) · [Source code](https://github.com/garvmakhija/MRI-Insight)
+
+</div>
+
+## At a glance
+
+Deep learning for brain MRI analysis. Built with Python, TensorFlow, Flask, SQLite.
+
+## System workflow
+
+```text
+MRI inputs
+    ↓
+preprocessing
+    ↓
+Attention U-Net / EfficientNetV2
+    ↓
+results
+    ↓
+visualization and PDF report
+```
+
+## Project documentation
 
 A local, privacy-first web interface for the supplied models:
 
@@ -54,3 +86,11 @@ The measurements describe the model's predicted foreground and voxel geometry. T
 The model configs serialize compile settings: the Attention U-Net lists Adam with learning rate `0.0001`, a custom `combined_loss` identifier, and a `dice_coef` metric; the classifier lists Adam with learning rate `0.001`, categorical cross-entropy with label smoothing `0.1`, and accuracy. These are the saved Keras compile configs, not a training notebook or run history. Training epochs, training batch size, augmentation details, and the full implementation of the custom segmentation loss are not available in the supplied files. The training-time input normalization cannot be established from these artifacts.
 
 For NIfTI input, the app checks equal dimensions, spatial units, and voxel-to-world affines. Those checks detect common cross-study or orientation mismatches, but NIfTI files without study identifiers do not prove that four matching files came from the same acquisition.
+
+---
+
+<div align="center">
+
+**Garv Makhija** · [Explore more projects](https://github.com/garvmakhija)
+
+</div>
